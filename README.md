@@ -6,16 +6,14 @@ I enjoy working close to the *engine room*: APIs, databases, algorithms, and sys
 
 ---
 
-## 🛠 What I Work With
+## 🛠 Tech Stack
 
 **Languages**
-- Python, Java, C, C#, JavaScript  
-- Comfortable picking up new languages quickly via patterns and fundamentals
+- Python, Java, C, C#, C++, JavaScript,   
 
 **Backend & Systems**
 - REST APIs, JSON pipelines, async workflows  
-- SQL (SQLite, PostgreSQL fundamentals)  
-- Linux / UNIX environments  
+- SQL  
 - Offline-first and data-consistent system design
 
 **Data & Algorithms**
@@ -26,7 +24,7 @@ I enjoy working close to the *engine room*: APIs, databases, algorithms, and sys
 
 ---
 
-## ♟ Featured Projects
+## ♟ Main Project
 
 ### 🔴 Red Squirrel — Chess Engine
 A from-scratch chess engine written in Python.
